@@ -15,8 +15,8 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @angular/core */ 6839);
 /* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! rxjs/operators */ 9095);
 /* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! rxjs/operators */ 6942);
-/* harmony import */ var src_environments_environment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! src/environments/environment */ 2340);
-/* harmony import */ var _skills_skills_service__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ./skills/skills.service */ 5798);
+/* harmony import */ var _skills_skills_service__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ./skills/skills.service */ 5798);
+/* harmony import */ var _core_endpoints__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @core/endpoints */ 532);
 
 
 
@@ -26,50 +26,10 @@ __webpack_require__.r(__webpack_exports__);
 class AboutService {
   constructor() {
     this.http = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.inject)(_angular_common_http__WEBPACK_IMPORTED_MODULE_3__.HttpClient);
-    this.skills = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.inject)(_skills_skills_service__WEBPACK_IMPORTED_MODULE_1__.SkillsService);
+    this.skills = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.inject)(_skills_skills_service__WEBPACK_IMPORTED_MODULE_0__.SkillsService);
   }
-  // private techStack: TechStack[] = [
-  //   {
-  //     categoryTitle: 'Frontend Developer',
-  //     techCategoryEnum: TechCategory.Frontend,
-  //     imgUrl: 'assets/img/typescript.png',
-  //     description: 'As a Frontend Senior Developer with expertise in Angular and React, I bring a wealth of knowledge and hands-on experience in developing modern and intuitive web applications. I am committed to delivering high-quality code, following industry best practices, and creating exceptional user interfaces that leave a lasting impact.',
-  //     rtl: false
-  //   },
-  //   {
-  //     categoryTitle: 'Backend Developer',
-  //     techCategoryEnum: TechCategory.Backend,
-  //     imgUrl: 'assets/img/node.png',
-  //     description: 'As a Backend Senior Developer, I bring a wealth of knowledge and hands-on experience in designing and building scalable, performant, and secure server-side applications. I am dedicated to delivering high-quality code, following best practices, and leveraging the latest technologies to create reliable and efficient backend systems.',
-  //     rtl: true
-  //   },
-  //   {
-  //     categoryTitle: 'Databases',
-  //     techCategoryEnum: TechCategory.Database,
-  //     imgUrl: 'assets/img/sql.png',
-  //     description: 'I am proficient in working with a variety of database technologies, including both SQL-based (such as  MySQL, PostgreSQL) and NoSQL-based (such as MongoDB) systems. I have a solid understanding of data modeling principles, normalization, and denormalization techniques, enabling me to design efficient and well-structured database schemas.',
-  //     rtl: false
-  //   },
-  //   {
-  //     categoryTitle: 'Testing Developer',
-  //     techCategoryEnum: TechCategory.TestingFramework,
-  //     imgUrl: 'assets/img/testing.png',
-  //     description: 'I have a strong understanding of different testing types, including functional testing, regression testing, integration testing, and user acceptance testing. I am skilled in identifying and prioritizing test cases based on risk analysis and requirements, ensuring maximum test coverage.',
-  //     rtl: true
-  //   },
-  //   {
-  //     categoryTitle: 'Cloud Developer',
-  //     techCategoryEnum: TechCategory.Cloud,
-  //     imgUrl: 'assets/img/aws.png',
-  //     description: 'I am proficient in working with major cloud platforms such as AWS. I have a solid understanding of cloud services, including compute, storage, networking, databases, and serverless architectures. I am skilled in leveraging cloud infrastructure-as-a-service (IaaS), platform-as-a-service (PaaS), and software-as-a-service (SaaS) offerings to build scalable and resilient applications.',
-  //     rtl: false
-  //   },
-  // ]
-  // getTechStack() {
-  //   return this.techStack;
-  // }
   getTechStackAsync() {
-    return this.skills.getSkillAsync().pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_4__.switchMap)(skills => this.http.get(`${src_environments_environment__WEBPACK_IMPORTED_MODULE_0__.environment.API_BASE_URL}/${src_environments_environment__WEBPACK_IMPORTED_MODULE_0__.environment.API_VERSION}/tech-category`).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_5__.map)(TechCategory => TechCategory.map(element => ({
+    return this.skills.getSkillsLocal().pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_4__.switchMap)(skills => this.http.get(_core_endpoints__WEBPACK_IMPORTED_MODULE_1__.TECH_CATEGORY_JSON).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_5__.map)(TechCategory => TechCategory.map(element => ({
       ...element,
       skills
     }))))));
@@ -194,42 +154,25 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-function AboutComponent_ng_container_14_ng_container_1_Template(rf, ctx) {
+function AboutComponent_portfolio_category_tech_skill_14_Template(rf, ctx) {
   if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵelementContainerStart"](0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵelementStart"](1, "portfolio-category-tech-skill", 7);
-    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtext"](2);
+    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵelementStart"](0, "portfolio-category-tech-skill", 6);
+    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtext"](1);
     _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵelementEnd"]();
-    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵelementContainerEnd"]();
   }
   if (rf & 2) {
-    const tech_r3 = ctx.$implicit;
+    const tech_r1 = ctx.$implicit;
+    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵproperty"]("skills", tech_r1.skills)("cateroryTitle", tech_r1.categoryTitle)("techCategoryEnum", tech_r1.techCategoryEnum)("imgUrl", tech_r1.imgUrl)("rtl", tech_r1.rtl);
     _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵadvance"](1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵproperty"]("skills", tech_r3.skills)("cateroryTitle", tech_r3.categoryTitle)("techCategoryEnum", tech_r3.techCategoryEnum)("imgUrl", tech_r3.imgUrl)("rtl", tech_r3.rtl);
-    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵadvance"](1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtextInterpolate1"](" ", tech_r3.description, " ");
-  }
-}
-function AboutComponent_ng_container_14_Template(rf, ctx) {
-  if (rf & 1) {
-    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵelementContainerStart"](0);
-    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtemplate"](1, AboutComponent_ng_container_14_ng_container_1_Template, 3, 6, "ng-container", 6);
-    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵelementContainerEnd"]();
-  }
-  if (rf & 2) {
-    const techStack_r1 = ctx.ngIf;
-    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵadvance"](1);
-    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵproperty"]("ngForOf", techStack_r1);
+    _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtextInterpolate1"](" ", tech_r1.description, "\n");
   }
 }
 class AboutComponent {
   constructor() {
     this.downloadsServices = (0,_angular_core__WEBPACK_IMPORTED_MODULE_7__.inject)(_core_services_file_downloads_service__WEBPACK_IMPORTED_MODULE_2__.FileDownloadsService);
     this.aboutService = (0,_angular_core__WEBPACK_IMPORTED_MODULE_7__.inject)(_core_services_about_service__WEBPACK_IMPORTED_MODULE_1__.AboutService);
-    this.techCategoryEnum = _core_models_tech_category_enum__WEBPACK_IMPORTED_MODULE_0__.TechCategory;
-  }
-  ngOnInit() {
     this.techStack$ = this.aboutService.getTechStackAsync();
+    this.techCategoryEnum = _core_models_tech_category_enum__WEBPACK_IMPORTED_MODULE_0__.TechCategory;
   }
   downloadResumen() {
     this.downloadsServices.download('/assets/doc/Jesus-Duarte-Resumen.pdf').subscribe(blob => {
@@ -250,7 +193,7 @@ AboutComponent.ɵcmp = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_7__["
   selectors: [["portfolio-about"]],
   decls: 16,
   vars: 3,
-  consts: [[1, "rounded-2xl", "py-10"], ["src", "assets/img/david_profile.jpg", "alt", "Profile picture", 1, "mx-auto", "h-48", "w-48", "rounded-full", "md:h-56", "md:w-56"], [1, "mx-auto", "text-center"], [1, "mt-10", "flex", "items-center", "justify-center", "gap-x-6"], ["color", "primary", 3, "clickEvent"], [4, "ngIf"], [4, "ngFor", "ngForOf"], [3, "skills", "cateroryTitle", "techCategoryEnum", "imgUrl", "rtl"]],
+  consts: [[1, "rounded-2xl", "py-10"], ["src", "assets/img/david_profile.jpg", "alt", "Profile picture", 1, "mx-auto", "h-48", "w-48", "rounded-full", "md:h-56", "md:w-56"], [1, "mx-auto", "text-center"], [1, "mt-10", "flex", "items-center", "justify-center", "gap-x-6"], ["color", "primary", 3, "clickEvent"], [3, "skills", "cateroryTitle", "techCategoryEnum", "imgUrl", "rtl", 4, "ngFor", "ngForOf"], [3, "skills", "cateroryTitle", "techCategoryEnum", "imgUrl", "rtl"]],
   template: function AboutComponent_Template(rf, ctx) {
     if (rf & 1) {
       _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵelement"](0, "portfolio-loader");
@@ -258,7 +201,7 @@ AboutComponent.ɵcmp = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_7__["
       _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵelement"](3, "img", 1);
       _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵelementEnd"]();
       _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵelementStart"](4, "div", 2)(5, "h1");
-      _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtext"](6, "Jesus David Duarte");
+      _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtext"](6, "David Duarte");
       _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵelementEnd"]();
       _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵelementStart"](7, "h2");
       _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtext"](8, "Software Engineer");
@@ -272,15 +215,15 @@ AboutComponent.ɵcmp = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_7__["
       });
       _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtext"](13, "Get Resume Here");
       _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵelementEnd"]()()()();
-      _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtemplate"](14, AboutComponent_ng_container_14_Template, 2, 1, "ng-container", 5);
+      _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵtemplate"](14, AboutComponent_portfolio_category_tech_skill_14_Template, 2, 6, "portfolio-category-tech-skill", 5);
       _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵpipe"](15, "async");
     }
     if (rf & 2) {
       _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵadvance"](14);
-      _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵproperty"]("ngIf", _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵpipeBind1"](15, 1, ctx.techStack$));
+      _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵproperty"]("ngForOf", _angular_core__WEBPACK_IMPORTED_MODULE_7__["ɵɵpipeBind1"](15, 1, ctx.techStack$));
     }
   },
-  dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_8__.NgForOf, _angular_common__WEBPACK_IMPORTED_MODULE_8__.NgIf, _shared_components_button_button_component__WEBPACK_IMPORTED_MODULE_3__.ButtonComponent, _shared_components_category_tech_skill_category_tech_skill_component__WEBPACK_IMPORTED_MODULE_4__.CategoryTechSkillComponent, _shared_components_banner_banner_component__WEBPACK_IMPORTED_MODULE_5__.BannerComponent, _shared_components_loader_loader_component__WEBPACK_IMPORTED_MODULE_6__.LoaderComponent, _angular_common__WEBPACK_IMPORTED_MODULE_8__.AsyncPipe],
+  dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_8__.NgForOf, _shared_components_button_button_component__WEBPACK_IMPORTED_MODULE_3__.ButtonComponent, _shared_components_category_tech_skill_category_tech_skill_component__WEBPACK_IMPORTED_MODULE_4__.CategoryTechSkillComponent, _shared_components_banner_banner_component__WEBPACK_IMPORTED_MODULE_5__.BannerComponent, _shared_components_loader_loader_component__WEBPACK_IMPORTED_MODULE_6__.LoaderComponent, _angular_common__WEBPACK_IMPORTED_MODULE_8__.AsyncPipe],
   styles: [".about-section[_ngcontent-%COMP%] {\n  padding-top: 5rem;\n  background: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.9) 75%, rgba(0, 0, 0, 0.8) 100%);\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL3NyYy9hcHAvbW9kdWxlcy9sYW5kaW5nLXBhZ2UvY29tcG9uZW50cy9hYm91dC9hYm91dC5jb21wb25lbnQuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNFLGlCQUFBO0VBQ0EsZ0dBQUE7QUFDRiIsInNvdXJjZXNDb250ZW50IjpbIi5hYm91dC1zZWN0aW9uIHtcbiAgcGFkZGluZy10b3A6IDVyZW07XG4gIGJhY2tncm91bmQ6IGxpbmVhci1ncmFkaWVudChcbiAgICB0byBib3R0b20sXG4gICAgIzAwMCAwJSxcbiAgICByZ2JhKDAsIDAsIDAsIDAuOSkgNzUlLFxuICAgIHJnYmEoMCwgMCwgMCwgMC44KSAxMDAlXG4gICk7XG59XG4iXSwic291cmNlUm9vdCI6IiJ9 */"]
 });
 
@@ -690,15 +633,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "ProjectsComponent": () => (/* binding */ ProjectsComponent)
 /* harmony export */ });
-/* harmony import */ var _store_operations_projects_projects_actions__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../../../store/operations/projects/projects.actions */ 2376);
 /* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @angular/core */ 6839);
-/* harmony import */ var _ngrx_store__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @ngrx/store */ 4307);
-/* harmony import */ var _angular_common_http__WEBPACK_IMPORTED_MODULE_6__ = __webpack_require__(/*! @angular/common/http */ 3765);
-/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_7__ = __webpack_require__(/*! @angular/common */ 6477);
+/* harmony import */ var _core_services_projects_project_service__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @core/services/projects/project.service */ 2879);
+/* harmony import */ var _angular_common__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @angular/common */ 6477);
 /* harmony import */ var _shared_components_wrapper_container_wrapper_container_component__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! ../../../../shared/components/wrapper-container/wrapper-container.component */ 5078);
 /* harmony import */ var _shared_components_loader_loader_component__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../../../shared/components/loader/loader.component */ 605);
 /* harmony import */ var _card_card_component__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! ./card/card.component */ 4367);
-
 
 
 
@@ -719,41 +659,27 @@ function ProjectsComponent_div_10_Template(rf, ctx) {
   if (rf & 1) {
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](0, "div", 6)(1, "div", 7);
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtemplate"](2, ProjectsComponent_div_10_portfolio_card_2_Template, 1, 1, "portfolio-card", 8);
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵpipe"](3, "async");
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]()();
   }
   if (rf & 2) {
     const ctx_r0 = _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵnextContext"]();
     _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵadvance"](2);
-    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("ngForOf", ctx_r0.projects);
+    _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("ngForOf", _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵpipeBind1"](3, 1, ctx_r0.projects$));
   }
 }
 class ProjectsComponent {
-  constructor(store, http) {
-    this.store = store;
-    this.http = http;
-    this.projects = [];
-    this.isLoading = false;
-    this.error = null;
+  constructor() {
+    this.service = (0,_angular_core__WEBPACK_IMPORTED_MODULE_4__.inject)(_core_services_projects_project_service__WEBPACK_IMPORTED_MODULE_0__.ServiceProjects);
     this.title = 'Projects';
     this.text = 'Summarizing hard work, concepts, technological stacks, frameworks, preprocessors, and databases. In this section, I present a compilation of my personal and professional projects. It represents the result of my hard work, diverse skill set, and innovative ideas, and demonstrates the use of various technologies, frameworks, preprocessors, and databases.';
-  }
-  ngOnInit() {
-    this.onSubscribeData();
-  }
-  onSubscribeData() {
-    this.projectsSub = this.http.get('./assets/data/Projects.json').subscribe(data => {
-      this.projects = data;
-    });
-  }
-  onDispatchAction() {
-    this.store.dispatch(_store_operations_projects_projects_actions__WEBPACK_IMPORTED_MODULE_0__.fetchProjects());
-  }
-  ngOnDestroy() {
-    this.projectsSub.unsubscribe();
+    this.projects$ = this.service.getProjectsLocal();
+    this.error = null;
+    this.isLoading = false;
   }
 }
 ProjectsComponent.ɵfac = function ProjectsComponent_Factory(t) {
-  return new (t || ProjectsComponent)(_angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵdirectiveInject"](_ngrx_store__WEBPACK_IMPORTED_MODULE_5__.Store), _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵdirectiveInject"](_angular_common_http__WEBPACK_IMPORTED_MODULE_6__.HttpClient));
+  return new (t || ProjectsComponent)();
 };
 ProjectsComponent.ɵcmp = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵdefineComponent"]({
   type: ProjectsComponent,
@@ -772,7 +698,7 @@ ProjectsComponent.ɵcmp = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_4_
       _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementStart"](8, "p");
       _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtext"](9);
       _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]()()();
-      _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtemplate"](10, ProjectsComponent_div_10_Template, 3, 1, "div", 5);
+      _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵtemplate"](10, ProjectsComponent_div_10_Template, 4, 3, "div", 5);
       _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelementEnd"]()();
       _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵelement"](11, "portfolio-loader");
     }
@@ -785,7 +711,7 @@ ProjectsComponent.ɵcmp = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_4_
       _angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵproperty"]("ngIf", !ctx.error);
     }
   },
-  dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_7__.NgForOf, _angular_common__WEBPACK_IMPORTED_MODULE_7__.NgIf, _shared_components_wrapper_container_wrapper_container_component__WEBPACK_IMPORTED_MODULE_1__.WrapperContainerComponent, _shared_components_loader_loader_component__WEBPACK_IMPORTED_MODULE_2__.LoaderComponent, _card_card_component__WEBPACK_IMPORTED_MODULE_3__.CardComponent],
+  dependencies: [_angular_common__WEBPACK_IMPORTED_MODULE_5__.NgForOf, _angular_common__WEBPACK_IMPORTED_MODULE_5__.NgIf, _shared_components_wrapper_container_wrapper_container_component__WEBPACK_IMPORTED_MODULE_1__.WrapperContainerComponent, _shared_components_loader_loader_component__WEBPACK_IMPORTED_MODULE_2__.LoaderComponent, _card_card_component__WEBPACK_IMPORTED_MODULE_3__.CardComponent, _angular_common__WEBPACK_IMPORTED_MODULE_5__.AsyncPipe],
   styles: [".grid-container[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: repeat(3, 500px);\n  gap: 8px;\n}\n/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL3NyYy9hcHAvbW9kdWxlcy9sYW5kaW5nLXBhZ2UvY29tcG9uZW50cy9wcm9qZWN0cy9wcm9qZWN0cy5jb21wb25lbnQuc2NzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNFLGFBQUE7RUFDQSx1Q0FBQTtFQUNBLFFBQUE7QUFDRiIsInNvdXJjZXNDb250ZW50IjpbIi5ncmlkLWNvbnRhaW5lciB7XG4gIGRpc3BsYXk6IGdyaWQ7XG4gIGdyaWQtdGVtcGxhdGUtY29sdW1uczogcmVwZWF0KDMsIDUwMHB4KTtcbiAgZ2FwOiA4cHg7XG59XG4iXSwic291cmNlUm9vdCI6IiJ9 */"]
 });
 

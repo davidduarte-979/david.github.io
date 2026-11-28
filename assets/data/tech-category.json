@@ -1,0 +1,42 @@
+[
+    {
+        "categoryTitle": "Frontend Developer",
+        "techCategoryEnum": 1,
+        "imgUrl": "assets/img/typescript.png",
+        "rtl": false,
+        "description": "As a Frontend Senior Developer with expertise in Angular and React, I bring a wealth of knowledge and hands-on experience in developing modern and intuitive web applications. I am committed to delivering high-quality code, following industry best practices, and creating exceptional user interfaces that leave a lasting impact.",
+        "__v": 0
+    },
+    {
+        "categoryTitle": "Backend Developer",
+        "techCategoryEnum": 2,
+        "imgUrl": "assets/img/node.png",
+        "rtl": true,
+        "description": "As a Backend Senior Developer, I bring a wealth of knowledge and hands-on experience in designing and building scalable, performant, and secure server-side applications. I am dedicated to delivering high-quality code, following best practices, and leveraging the latest technologies to create reliable and efficient backend systems.",
+        "__v": 0
+    },
+    {
+        "categoryTitle": "Databases",
+        "techCategoryEnum": 4,
+        "imgUrl": "assets/img/sql.png",
+        "rtl": false,
+        "description": "I am proficient in working with a variety of database technologies, including both SQL-based (such as  MySQL, PostgreSQL) and NoSQL-based (such as MongoDB) systems. I have a solid understanding of data modeling principles, normalization, and denormalization techniques, enabling me to design efficient and well-structured database schemas.",
+        "__v": 0
+    },
+    {
+        "categoryTitle": "Testing Developer",
+        "techCategoryEnum": 5,
+        "imgUrl": "assets/img/testing.png",
+        "rtl": true,
+        "description": "I have a strong understanding of different testing types, including functional testing, regression testing, integration testing, and user acceptance testing. I am skilled in identifying and prioritizing test cases based on risk analysis and requirements, ensuring maximum test coverage.",
+        "__v": 0
+    },
+    {
+        "categoryTitle": "Cloud Developer",
+        "techCategoryEnum": 3,
+        "imgUrl": "assets/img/aws.png",
+        "rtl": false,
+        "description": "I am proficient in working with major cloud platforms such as AWS. I have a solid understanding of cloud services, including compute, storage, networking, databases, and serverless architectures. I am skilled in leveraging cloud infrastructure-as-a-service (IaaS), platform-as-a-service (PaaS), and software-as-a-service (SaaS) offerings to build scalable and resilient applications.",
+        "__v": 0
+    }
+]

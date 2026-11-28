@@ -1,0 +1,190 @@
+[
+    {
+        "name": "Angular",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg",
+        "yearsOfExperience": 6,
+        "description": "My expertise lies in leveraging Angular's powerful features such as component-based architecture, dependency injection, and reactive programming using RxJS. I have successfully built and maintained large-scale applications, utilizing Angular's comprehensive tooling and development ecosystem.",
+        "category": 1
+    },
+    {
+        "name": "Node.js",
+        "knowledge": 100,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
+        "yearsOfExperience": 6,
+        "description": "in Node.js, I have established a strong foundation in server-side JavaScript development. I possess in-depth knowledge and expertise in leveraging Node.js to build scalable and high-performance web applications.",
+        "category": 2
+    },
+    {
+        "name": "Css",
+        "knowledge": 100,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg",
+        "yearsOfExperience": 6,
+        "description": "With a strong command over CSS (Cascading Style Sheets), I possess the skills to create visually appealing and engaging user interfaces. I have developed expertise in leveraging CSS to style and layout web pages with precision and creativity.",
+        "category": 1
+    },
+    {
+        "name": "MondoDB",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
+        "yearsOfExperience": 6,
+        "description": "With expertise in MongoDB, I possess a strong understanding of this NoSQL database technology and its application in modern web development. I have successfully utilized MongoDB to build scalable and flexible data storage solutions.",
+        "category": 4
+    },
+    {
+        "name": "Typescript",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
+        "yearsOfExperience": 6,
+        "description": "I am skilled in leveraging TypeScript's powerful tooling and language features to facilitate efficient development workflows. I am proficient in utilizing TypeScript's transpilation process to convert TypeScript code into JavaScript that runs on different platforms and browsers.",
+        "category": 1
+    },
+    {
+        "name": "Tailwind",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg",
+        "yearsOfExperience": 6,
+        "description": "My proficiency in Tailwind CSS lies in its unique approach of using utility classes to style and design web interfaces. I am skilled in leveraging Tailwind CSS's extensive collection of utility classes to rapidly prototype and build user interfaces with minimal custom CSS.",
+        "category": 1
+    },
+    {
+        "name": "Nest.js",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-plain.svg",
+        "yearsOfExperience": 6,
+        "description": "Nest.js combines the best practices of object-oriented programming, functional programming, and the modular architecture of frameworks like Angular. I am skilled in leveraging Nest.js's features, such as decorators, dependency injection, and decorators, to create highly organized and testable code.",
+        "category": 2
+    },
+    {
+        "name": "AWS",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg",
+        "yearsOfExperience": 6,
+        "description": "I am proficient in utilizing AWS core services, including Amazon EC2 for virtual server provisioning, Amazon S3 for scalable object storage, and Amazon RDS for managed relational databases. I have experience in leveraging these services to build highly available and fault-tolerant architectures.",
+        "category": 3
+    },
+    {
+        "name": "Express",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://w7.pngwing.com/pngs/925/447/png-transparent-express-js-node-js-javascript-mongodb-node-js-text-trademark-logo.png",
+        "yearsOfExperience": 6,
+        "description": "I am skilled in building RESTful APIs using Express.js, adhering to best practices for resource naming, HTTP methods, and status codes. I can effectively handle data validation, input sanitization, and response formatting to ensure the integrity and security of the API.",
+        "category": 2
+    },
+    {
+        "name": "Javascript",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg",
+        "yearsOfExperience": 6,
+        "description": "With expertise in JavaScript, I bring a strong understanding of this versatile programming language to my web development projects. With 8 years of experience, I have successfully utilized JavaScript to build dynamic and interactive web applications.",
+        "category": 1
+    },
+    {
+        "name": "MySql",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+        "yearsOfExperience": 6,
+        "description": "With expertise in MySQL, I possess a strong understanding of this popular open-source relational database management system. With [X] years of experience, I have successfully utilized MySQL to design, develop, and maintain efficient and reliable databases for various web applications.",
+        "category": 4
+    },
+    {
+        "name": "PostgreSQL",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
+        "yearsOfExperience": 6,
+        "description": "I am proficient in creating and optimizing database schemas, tables, and indexes using PostgreSQL's SQL (Structured Query Language). I have a deep understanding of SQL syntax, enabling me to write complex queries, joins, and subqueries to retrieve and manipulate data effectively.",
+        "category": 4
+    },
+    {
+        "name": "C#",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-line.svg",
+        "yearsOfExperience": 6,
+        "description": "C# is a powerful and modern object-oriented language that is widely used in the development of desktop, web, and mobile applications. I am proficient in leveraging C#'s features such as strong typing, automatic memory management, and extensive standard libraries to write clean, maintainable, and efficient code.",
+        "category": 2
+    },
+    {
+        "name": "Git",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+        "yearsOfExperience": 6,
+        "description": "With expertise in Git, I possess a strong understanding of this distributed version control system, which is widely used in software development projects.",
+        "category": 1
+    },
+    {
+        "name": ".Net Core",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg",
+        "yearsOfExperience": 6,
+        "description": "With expertise in .NET Core, I possess a strong understanding of this powerful and cross-platform framework for building modern web, desktop, and cloud applications.  I have successfully utilized .NET Core to develop scalable, high-performance, and maintainable software solutions.",
+        "category": 2
+    },
+    {
+        "name": "Jasmine",
+        "knowledge": 100,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jasmine/jasmine-plain.svg",
+        "yearsOfExperience": 6,
+        "description": "With expertise in Jasmine, I possess a strong understanding of this popular JavaScript testing framework used for behavior-driven development (BDD) and unit testing.",
+        "category": 5
+    },
+    {
+        "name": "Jest",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg",
+        "yearsOfExperience": 6,
+        "description": "With expertise in Jest, I possess a strong understanding of this popular JavaScript testing framework used for unit testing, integration testing, and snapshot testing.",
+        "category": 5
+    },
+    {
+        "name": "Karma",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/karma/karma-original.svg",
+        "yearsOfExperience": 6,
+        "description": "By adopting the Karma Developer Unit Testing methodology, developers can gain confidence in the correctness of their karma-related code units. It helps uncover bugs, edge cases, and inconsistencies, allowing developers to fix issues early in the development cycle.",
+        "category": 5
+    },
+    {
+        "name": "HTML",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg",
+        "yearsOfExperience": 6,
+        "description": "I am well-versed in utilizing HTML best practices for accessibility, including providing alternative text for images, using semantic tags, and structuring content to be screen reader-friendly. ",
+        "category": 1
+    },
+    {
+        "name": "Github",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
+        "yearsOfExperience": 5,
+        "description": "With my GitHub expertise, I can assist development teams in optimizing their version control processes, fostering collaboration, and enhancing productivity. I am dedicated to leveraging the full potential of GitHub to empower teams and enable smooth and efficient software development lifecycles.",
+        "category": 1,
+        "__v": 0
+    },
+    {
+        "name": "Bootstrap",
+        "knowledge": 100,
+        "proficient": true,
+        "logo": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg",
+        "yearsOfExperience": 6,
+        "description": "As a Bootstrap Specialist, I possess in-depth knowledge and expertise in utilizing Bootstrap, a powerful front-end framework for building responsive and mobile-first websites and web applications.",
+        "category": 1,
+        "__v": 0
+    }
+]

@@ -233,6 +233,24 @@ CoreModule.ɵinj = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_1__["ɵɵ
 
 /***/ }),
 
+/***/ 532:
+/*!***********************************!*\
+  !*** ./src/app/core/endpoints.ts ***!
+  \***********************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+__webpack_require__.r(__webpack_exports__);
+/* harmony export */ __webpack_require__.d(__webpack_exports__, {
+/* harmony export */   "PROJECTS_JSON": () => (/* binding */ PROJECTS_JSON),
+/* harmony export */   "SKILLS_JSON": () => (/* binding */ SKILLS_JSON),
+/* harmony export */   "TECH_CATEGORY_JSON": () => (/* binding */ TECH_CATEGORY_JSON)
+/* harmony export */ });
+const PROJECTS_JSON = './assets/data/projects.json';
+const TECH_CATEGORY_JSON = './assets/data/tech-category.json';
+const SKILLS_JSON = './assets/data/skills.json';
+
+/***/ }),
+
 /***/ 7574:
 /*!*******************************************!*\
   !*** ./src/app/core/guards/auth.guard.ts ***!
@@ -704,11 +722,13 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "ServiceProjects": () => (/* binding */ ServiceProjects)
 /* harmony export */ });
+/* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! rxjs/operators */ 6942);
 /* harmony import */ var _environments_environment__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! ../../../../environments/environment */ 2340);
-/* harmony import */ var rxjs_operators__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! rxjs/operators */ 6942);
 /* harmony import */ var _core_interceptors_auth_interceptor_service__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! @core/interceptors/auth-interceptor.service */ 7151);
-/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @angular/core */ 6839);
-/* harmony import */ var _angular_common_http__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @angular/common/http */ 3765);
+/* harmony import */ var _endpoints__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! ../../endpoints */ 532);
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @angular/core */ 6839);
+/* harmony import */ var _angular_common_http__WEBPACK_IMPORTED_MODULE_5__ = __webpack_require__(/*! @angular/common/http */ 3765);
+
 
 
 
@@ -722,7 +742,7 @@ class ServiceProjects {
   getAllProjects() {
     return this.http.get(`${_environments_environment__WEBPACK_IMPORTED_MODULE_0__.environment.API_URL_FIREBASE}.json`, {
       context: (0,_core_interceptors_auth_interceptor_service__WEBPACK_IMPORTED_MODULE_1__.checkAuthToken)()
-    }).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_2__.map)(responseData => {
+    }).pipe((0,rxjs_operators__WEBPACK_IMPORTED_MODULE_3__.map)(responseData => {
       for (const key in responseData) {
         if (responseData.hasOwnProperty(key)) {
           this.projectsArray.push({
@@ -746,11 +766,14 @@ class ServiceProjects {
   deleteProjects(id) {
     return this.http.delete(`${_environments_environment__WEBPACK_IMPORTED_MODULE_0__.environment.API_URL_FIREBASE}/${id}.json`).subscribe();
   }
+  getProjectsLocal() {
+    return this.http.get(_endpoints__WEBPACK_IMPORTED_MODULE_2__.PROJECTS_JSON);
+  }
 }
 ServiceProjects.ɵfac = function ServiceProjects_Factory(t) {
-  return new (t || ServiceProjects)(_angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵinject"](_angular_common_http__WEBPACK_IMPORTED_MODULE_4__.HttpClient));
+  return new (t || ServiceProjects)(_angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵinject"](_angular_common_http__WEBPACK_IMPORTED_MODULE_5__.HttpClient));
 };
-ServiceProjects.ɵprov = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdefineInjectable"]({
+ServiceProjects.ɵprov = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_4__["ɵɵdefineInjectable"]({
   token: ServiceProjects,
   factory: ServiceProjects.ɵfac,
   providedIn: 'root'
@@ -769,10 +792,12 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony export */ __webpack_require__.d(__webpack_exports__, {
 /* harmony export */   "SkillsService": () => (/* binding */ SkillsService)
 /* harmony export */ });
-/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @angular/core */ 6839);
+/* harmony import */ var _angular_core__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @angular/core */ 6839);
 /* harmony import */ var _core_models_tech_category_enum__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! @core/models/tech-category.enum */ 363);
-/* harmony import */ var _angular_common_http__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! @angular/common/http */ 3765);
+/* harmony import */ var _angular_common_http__WEBPACK_IMPORTED_MODULE_4__ = __webpack_require__(/*! @angular/common/http */ 3765);
 /* harmony import */ var src_environments_environment__WEBPACK_IMPORTED_MODULE_1__ = __webpack_require__(/*! src/environments/environment */ 2340);
+/* harmony import */ var _core_endpoints__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! @core/endpoints */ 532);
+
 
 
 
@@ -780,7 +805,7 @@ __webpack_require__.r(__webpack_exports__);
 
 class SkillsService {
   constructor() {
-    this.http = (0,_angular_core__WEBPACK_IMPORTED_MODULE_2__.inject)(_angular_common_http__WEBPACK_IMPORTED_MODULE_3__.HttpClient);
+    this.http = (0,_angular_core__WEBPACK_IMPORTED_MODULE_3__.inject)(_angular_common_http__WEBPACK_IMPORTED_MODULE_4__.HttpClient);
     this.overAllYearsOfExperience = new Date().getFullYear() - new Date('01/01/2017').getFullYear();
     this.skills = [{
       name: 'Angular',
@@ -948,11 +973,14 @@ class SkillsService {
   getSkillAsync() {
     return this.http.get(`${src_environments_environment__WEBPACK_IMPORTED_MODULE_1__.environment.API_BASE_URL}/${src_environments_environment__WEBPACK_IMPORTED_MODULE_1__.environment.API_VERSION}/skills`);
   }
+  getSkillsLocal() {
+    return this.http.get(_core_endpoints__WEBPACK_IMPORTED_MODULE_2__.SKILLS_JSON);
+  }
 }
 SkillsService.ɵfac = function SkillsService_Factory(t) {
   return new (t || SkillsService)();
 };
-SkillsService.ɵprov = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_2__["ɵɵdefineInjectable"]({
+SkillsService.ɵprov = /*@__PURE__*/_angular_core__WEBPACK_IMPORTED_MODULE_3__["ɵɵdefineInjectable"]({
   token: SkillsService,
   factory: SkillsService.ɵfac,
   providedIn: 'root'
