@@ -2,17 +2,17 @@ import { Injectable } from '@angular/core';
 import { NavLink } from '@core/models/nav-link';
 
 @Injectable({
-  providedIn: 'root'
+  providedIn: 'root',
 })
 export class NavService {
   private navLinks: NavLink[] = [
     {
       title: 'Home',
-      link: '/'
+      link: '/',
     },
     {
       title: 'Dashboard',
-      link: '/dashboard'
+      link: '/dashboard',
     },
     {
       title: 'About',
@@ -30,7 +30,7 @@ export class NavService {
       title: 'Contact',
       link: '/contact'
     },
-  ]
+  ];
 
   getNavLinks() {
     return this.navLinks;

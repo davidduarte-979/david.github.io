@@ -24,12 +24,12 @@ const routes: Routes = [
   },
   {
     path: '**',
-    redirectTo: '/page-not-found'
-  }
+    redirectTo: '/page-not-found',
+  },
 ];
 
 @NgModule({
   imports: [RouterModule.forRoot(routes)],
   exports: [RouterModule],
 })
-export class AppRoutingModule { }
+export class AppRoutingModule {}
