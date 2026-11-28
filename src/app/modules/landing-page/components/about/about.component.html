@@ -6,7 +6,7 @@
       alt="Profile picture">
   </figure>
   <div class="mx-auto text-center">
-    <h1>Jesus David Duarte</h1>
+    <h1>David Duarte</h1>
     <h2>Software Engineer</h2>
     <p>Highly skilled and innovative Software Engineer
       with a strong background in developing and implementing cutting-edge software solutions.</p>
@@ -15,11 +15,12 @@
     </div>
   </div>
 </portfolio-banner>
-<ng-container *ngIf="(techStack$ | async) as techStack">
-  <ng-container *ngFor="let tech of techStack">
-    <portfolio-category-tech-skill [skills]="tech.skills" [cateroryTitle]="tech.categoryTitle"
-      [techCategoryEnum]="tech.techCategoryEnum" [imgUrl]="tech.imgUrl" [rtl]="tech.rtl">
-      {{tech.description}}
-    </portfolio-category-tech-skill>
-  </ng-container>
-</ng-container>
+
+<portfolio-category-tech-skill *ngFor="let tech of techStack$ | async"
+  [skills]="tech.skills"
+  [cateroryTitle]="tech.categoryTitle"
+  [techCategoryEnum]="tech.techCategoryEnum"
+  [imgUrl]="tech.imgUrl"
+  [rtl]="tech.rtl">
+  {{tech.description}}
+</portfolio-category-tech-skill>

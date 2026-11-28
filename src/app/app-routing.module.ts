@@ -6,11 +6,6 @@ import { AuthGuard } from '@core/guards/auth.guard';
 const routes: Routes = [
   {
     path: '',
-    redirectTo: 'home',
-    pathMatch: 'full'
-  },
-  {
-    path: 'home',
     loadChildren: () => import('./modules/landing-page/landing-page.module').then(m => m.LandingPageModule)
   },
   {

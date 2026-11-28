@@ -4,6 +4,7 @@ import { TechCategory } from '@core/models/tech-category.enum';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { environment } from 'src/environments/environment';
+import { SKILLS_JSON } from '@core/endpoints';
 
 @Injectable({
   providedIn: 'root',
@@ -213,5 +214,9 @@ export class SkillsService {
 
   getSkillAsync(): Observable<Skill[]> {
     return this.http.get<Skill[]>(`${environment.API_BASE_URL}/${environment.API_VERSION}/skills`)
+  }
+
+  getSkillsLocal(): Observable<Skill[]> {
+    return this.http.get<Skill[]>(SKILLS_JSON)
   }
 }

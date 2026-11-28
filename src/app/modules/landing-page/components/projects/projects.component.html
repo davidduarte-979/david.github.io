@@ -19,7 +19,7 @@
     <div *ngIf="!error" class="container">
       <div class="row justify-content-center">
         <portfolio-card
-          *ngFor="let project of projects"
+          *ngFor="let project of projects$ | async"
           class="py-3 px-4 col-12 col-md-5 col-lg-4"
           [project]="project"
         >
